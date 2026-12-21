@@ -11,6 +11,12 @@ function toggleNav(o){nav.classList.toggle("open",o);lb.setAttribute("aria-expan
 lb.addEventListener("click",()=>toggleNav(!nav.classList.contains("open")));
 nav.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.l,true);toggleNav(false);try{if(/^https?:/.test(location.protocol))history.replaceState(null,"",new URL((b.dataset.l==="en"?"":b.dataset.l+"/")+(page==="quality"?"quality.html":""),BASE).pathname+location.hash)}catch(e){}}));
 addEventListener("keydown",e=>{if(e.key==="Escape"&&nav.classList.contains("open")){toggleNav(false);lb.focus()}});
+const DN={},XN={rom:{en:"Romani",ro:"Romani",fr:"Romani",de:"Romani",es:"Romaní",it:"Romaní",hu:"Romani"},rue:{en:"Rusyn",ro:"Rusină",fr:"Ruthène",de:"Russinisch",es:"Rusino",it:"Ruteno",hu:"Ruszin"},crh:{en:"Crimean Tatar",ro:"Tătară crimeeană",fr:"Tatar de Crimée",de:"Krimtatarisch",es:"Tártaro de Crimea",it:"Tataro di Crimea",hu:"Krími tatár"},sat:{en:"Santali",ro:"Santali",fr:"Santali",de:"Santali",es:"Santalí",it:"Santali",hu:"Santali"}};
+function langIn(c,v){
+  const nat=Object.fromEntries(LANGS)[c];let r=XN[c]?(XN[c][v]||XN[c].en):"";if(r)return r;
+  for(const t of [v,"en"]){try{DN[t]=DN[t]||new Intl.DisplayNames([t],{type:"language"});const n=DN[t].of(c);if(n&&n.toLowerCase()!==c.toLowerCase()){r=n;break}}catch(e){}}
+  r=r||nat;return r.charAt(0).toUpperCase()+r.slice(1)
+}
 function fill(){
   const u=UI[lang];
   document.querySelectorAll("[data-i]").forEach(e=>{let t=u[e.dataset.i];if(t===undefined)return;e.textContent=t.replace("{list}",S.minor)});
@@ -19,7 +25,7 @@ function fill(){
   $("#date")&&($("#date").textContent=u.date);
   $("#ver")&&($("#ver").textContent=S.version);
   document.querySelectorAll("a[data-q]").forEach(a=>{a.href=a.dataset.q+"?lang="+lang});
-  nav.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===lang)));
+  nav.querySelectorAll("button").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.l===lang));b.title=langIn(b.dataset.l,lang)});
   $("#aat").setAttribute("aria-label","Aa "+u.fs);$("#fp").setAttribute("aria-label","A+ "+u.fs);$("#fm").setAttribute("aria-label","A− "+u.fs);
   $("#hc").setAttribute("aria-label","◐ "+u.ct);$("#up").setAttribute("aria-label","↑ "+u.top);
   const fl=$("#flag");fl.textContent=u.flag;fl.hidden=!S.low.includes(lang);
