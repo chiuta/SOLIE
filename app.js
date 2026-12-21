@@ -94,7 +94,7 @@ function buildTracks(){
 if(page==="main"){
   const v=$("#v"),sub=$("#sub");
   sub.addEventListener("change",()=>{subLang=sub.value||null;subPinned=true;applyTracks()});
-  const vt=$("#vtts");LANGS.forEach(([l],i)=>{if(i)vt.append(" · ");const a=document.createElement("a");a.href=new URL("captions/solie."+l+".vtt",BASE).href;a.textContent=l.toUpperCase();a.download="";vt.appendChild(a)});
+  const vt=$("#vtts");LANGS.forEach(([l,n])=>{const d=document.createElement("div");d.className="chip";const s=document.createElement("span");s.textContent=n;s.lang=l;d.appendChild(s);["vtt","srt"].forEach(x=>{const a=document.createElement("a");a.href=new URL("captions/solie."+l+"."+x,BASE).href;a.textContent=x.toUpperCase();a.download="";a.setAttribute("aria-label",n+" "+x.toUpperCase());d.appendChild(a)});vt.appendChild(d)});
   const sl=$("#src");S.sources.forEach(([t,u])=>{const li=document.createElement("li"),a=document.createElement("a");a.href=u;a.textContent=t;a.rel="noopener noreferrer";li.appendChild(a);sl.appendChild(li)});
   const ld=()=>{const e=document.createElement("script");e.src=new URL("caps.js",BASE).href;document.body.appendChild(e)};
   if("requestIdleCallback" in window)requestIdleCallback(ld,{timeout:1500});else setTimeout(ld,300);
