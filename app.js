@@ -93,7 +93,7 @@ function applyTracks(){const v=$("#v");if(!v)return;for(const t of v.textTracks)
 function buildTracks(){
   const v=$("#v");
   LANGS.forEach(([l,n])=>{
-    let o="WEBVTT\n\n";S.cues.forEach((c,i)=>{o+=(i+1)+"\n"+ts(c[0])+" --> "+ts(c[1])+"\n"+S.caps[l][i]+"\n\n"});
+    let o="WEBVTT\n\n";S.cues.forEach((c,i)=>{o+=(i+1)+"\n"+ts(c[0])+" --> "+ts(c[1])+" line:-4 align:center\n"+S.caps[l][i]+"\n\n"});
     const t=document.createElement("track");t.kind="subtitles";t.srclang=l;t.label=n;
     t.src=URL.createObjectURL(new Blob([o],{type:"text/vtt"}));t.addEventListener("load",applyTracks);v.appendChild(t)});
 }
