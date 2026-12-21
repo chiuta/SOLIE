@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · **Romani** · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · **Romani** · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
 
 # SOLIE
 
@@ -7,6 +7,8 @@ Jekh video-mesaži katar e Rumunija pal o dzinipe e khetanipengo.
 Jekh pandž-minutakero video-mesaži vaš e internacionali konferenca „Viksit Bharat: Tribal Perspectives and Contributions” ando Jharkhand, Indija. Vakerel pal o dzinipe so len e rumunike gavutne khetanipa (bača, khetane vesha, tiknaripe thaj ušaripe, gilja, sastarne rukha thaj livade vaš char) thaj sar si les trajinde.
 
 > E rumunike gavutne na akharen pe sar autoktone manusha ando UN-eskero than. O video phenel kado putardes thaj vakerel pal jekh them, na pal jekhipe.
+
+> Subtitlurja thaj lekhipe e thanestar si ando chiba sa e kamunitaten nacionalnen kaj si prindžarde oficialo ande Rumunija: Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый.
 
 **Dikh:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
@@ -22,7 +24,7 @@ Jekh pandž-minutakero video-mesaži vaš e internacionali konferenca „Viksit 
 
 XX
 
-O vakeripe si ando anglikano, jekha dzenerime katar kompjuteri glaso. E subtitlurja si ando 27 chiba.
+O vakeripe si ando anglikano, jekha dzenerime katar kompjuteri glaso. E subtitlurja si ando 30 chiba.
 
 ## Sursi
 
@@ -42,3 +44,4 @@ Apache-2.0 (LICENSE, NOTICE).
 Versija: 1.0 · Palutni dikhipe: 21.12.2026
 
 Kerdo katar Alexandru-Ionuț Chiuță (Alexio)
+

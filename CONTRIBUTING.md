@@ -1,0 +1,5 @@
+# Translating SOLIE / Traduceri
+
+**English.** The video is subtitled in 30 languages, all machine translations that no native speaker has reviewed yet (the weakest are marked ◐ on the page). Mundari, Ho, Kurukh, Nagpuri, Kharia and other languages spoken around the conference are **not** included, because I could not produce reliable text in them. If you speak one of them, fill the last column of `captions/TEMPLATE.tsv` (49 lines, one per subtitle) and open a pull request or write to alexio@trom.tf. Corrections to any existing language are just as welcome: edit the `.vtt` file and tell us.
+
+**Română.** Filmul are subtitrări în 30 de limbi, toate traduceri automate, încă nerevizuite de vorbitori nativi (cele mai slabe sunt marcate ◐ pe pagină). Mundari, ho, kurukh, nagpuri, kharia și alte limbi din zona conferinței **nu** sunt incluse, pentru că nu am putut produce text de încredere în ele. Dacă vorbiți una dintre ele, completați ultima coloană din `captions/TEMPLATE.tsv` (49 de rânduri) și deschideți un pull request sau scrieți la alexio@trom.tf. Corecturile pentru limbile existente sunt la fel de binevenite.

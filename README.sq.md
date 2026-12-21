@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · **Shqip** · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · **Shqip** · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
 
 # SOLIE
 
@@ -7,6 +7,8 @@ Një mesazh video nga Rumania për dijen e bashkësive.
 Një mesazh video pesë-minutësh për konferencën ndërkombëtare «Viksit Bharat: Tribal Perspectives and Contributions» në Jharkhand, Indi. Flet për dijen që mbartin bashkësitë e fshatrave rumune (barinj, pyje të përbashkëta, qëndisje dhe endje, këngë, bimë shëruese dhe livadhe sane) dhe për mënyrën si mbahet e gjallë.
 
 > Fshatarët rumunë zakonisht nuk quhen popuj autoktonë në kuptimin e OKB-së. Videoja e thotë hapur dhe flet për tokë të përbashkët, jo për barazim.
+
+> Titrat dhe tekstet e faqes ofrohen në gjuhët e të gjitha pakicave kombëtare të njohura zyrtarisht të Rumanisë: Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый.
 
 **Shiko:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
@@ -22,7 +24,7 @@ Një mesazh video pesë-minutësh për konferencën ndërkombëtare «Viksit Bha
 
 XX
 
-Rrëfimi është në anglisht, me një zë të krijuar nga kompjuteri. Titrat janë në 27 gjuhë.
+Rrëfimi është në anglisht, me një zë të krijuar nga kompjuteri. Titrat janë në 30 gjuhë.
 
 ## Burimet
 
@@ -42,3 +44,4 @@ Apache-2.0 (LICENSE, NOTICE).
 Versioni: 1.0 · Përditësuar së fundi: 21.12.2026
 
 Realizuar nga Alexandru-Ionuț Chiuță (Alexio)
+

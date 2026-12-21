@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · **Esperanto** · [Latina](README.la.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · **Esperanto** · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
 
 # SOLIE
 
@@ -7,6 +7,8 @@ Videomesaĝo el Rumanio pri la scio de komunumoj.
 Kvinminuta videomesaĝo por la internacia konferenco «Viksit Bharat: Tribal Perspectives and Contributions» en Ĵarkhando, Barato. Ĝi parolas pri la scio, kiun portas la rumanaj vilaĝaj komunumoj (paŝtistoj, komunaj arbaroj, brodado kaj teksado, kantoj, kuracaj plantoj kaj fojnejoj) kaj pri tio, kiel ĝi restas viva.
 
 > Rumanaj vilaĝanoj kutime ne estas nomataj indiĝenaj popoloj laŭ la senco de UN. La video diras tion malkaŝe kaj parolas pri komuna tereno, ne pri egaleco.
+
+> Subtekstoj kaj paĝaj tekstoj disponeblas en la lingvoj de ĉiuj oficiale rekonitaj naciaj minoritatoj de Rumanio: Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый.
 
 **Spekti:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
@@ -22,7 +24,7 @@ Kvinminuta videomesaĝo por la internacia konferenco «Viksit Bharat: Tribal Per
 
 XX
 
-La rakonto estas en la angla, per komputile generita voĉo. Subtekstoj disponeblas en 27 lingvoj.
+La rakonto estas en la angla, per komputile generita voĉo. Subtekstoj disponeblas en 30 lingvoj.
 
 ## Fontoj
 
@@ -42,3 +44,4 @@ Apache-2.0 (LICENSE, NOTICE).
 Versio: 1.0 · Lasta ĝisdatigo: 21.12.2026
 
 Farita de Alexandru-Ionuț Chiuță (Alexio)
+

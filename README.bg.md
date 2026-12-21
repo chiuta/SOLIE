@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · **Български** · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · **Български** · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
 
 # SOLIE
 
@@ -7,6 +7,8 @@
 Петминутно видеопослание за международната конференция „Viksit Bharat: Tribal Perspectives and Contributions“ в Джаркханд, Индия. То разказва за знанието, което носят румънските селски общности (овчари, общи гори, бродерия и тъкане, песни, лечебни растения и сенокосни ливади) и за това как то се пази живо.
 
 > Румънските селяни обикновено не се наричат коренни народи в смисъла на ООН. Видеото го казва открито и говори за обща основа, не за еднаквост.
+
+> Субтитрите и текстовете на страницата са налични на езиците на всички официално признати национални малцинства в Румъния: Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый.
 
 **Гледай:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
@@ -22,7 +24,7 @@
 
 XX
 
-Разказът е на английски, с компютърно генериран глас. Субтитрите са налични на 27 езика.
+Разказът е на английски, с компютърно генериран глас. Субтитрите са налични на 30 езика.
 
 ## Източници
 
@@ -42,3 +44,4 @@ Apache-2.0 (LICENSE, NOTICE).
 Версия: 1.0 · Последна актуализация: 21.12.2026
 
 Автор: Alexandru-Ionuț Chiuță (Alexio)
+

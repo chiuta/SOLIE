@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · **Hrvatski** · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · **Hrvatski** · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
 
 # SOLIE
 
@@ -7,6 +7,8 @@ Video poruka iz Rumunjske o znanju zajednica.
 Petominutna video poruka za međunarodnu konferenciju „Viksit Bharat: Tribal Perspectives and Contributions“ u Jharkhandu, Indija. Govori o znanju koje nose rumunjske seoske zajednice (pastiri, zajedničke šume, vez i tkanje, pjesme, ljekovito bilje i livade) i o tome kako se ono održava živim.
 
 > Rumunjski seljaci se obično ne nazivaju starosjedilačkim narodima u smislu UN-a. Video to otvoreno kaže i govori o zajedničkom tlu, a ne o istovjetnosti.
+
+> Titlovi i tekstovi stranice dostupni su na jezicima svih službeno priznatih nacionalnih manjina Rumunjske: Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый.
 
 **Gledaj:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
@@ -22,7 +24,7 @@ Petominutna video poruka za međunarodnu konferenciju „Viksit Bharat: Tribal P
 
 XX
 
-Pripovijedanje je na engleskom, računalno generiranim glasom. Titlovi su dostupni na 27 jezika.
+Pripovijedanje je na engleskom, računalno generiranim glasom. Titlovi su dostupni na 30 jezika.
 
 ## Izvori
 
@@ -42,3 +44,4 @@ Apache-2.0 (LICENSE, NOTICE).
 Verzija: 1.0 · Zadnje ažuriranje: 21.12.2026
 
 Izradio: Alexandru-Ionuț Chiuță (Alexio)
+

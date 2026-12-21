@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar** · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar** · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
 
 # SOLIE: üzenet Romániából
 
@@ -8,16 +8,18 @@ Videóüzenet Romániából a közösségi tudásról.
 
 > A román falusiakat az ENSZ értelmében általában nem nevezik őslakos népeknek. A videó ezt nyíltan kimondja, és közös alapról beszél, nem azonosságról.
 
+> A feliratok és az oldal szövegei Románia valamennyi hivatalosan elismert nemzeti kisebbségének nyelvén elérhetők: Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый.
+
 **Megtekintés:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
 ## A tárhely tartalma
 
 | | |
 |---|---|
-| `index.html` | az oldal videólejátszóval és 27 nyelvű felirattal |
+| `index.html` | az oldal videólejátszóval és 30 nyelvű felirattal |
 | `video/solie-web.mp4` | webes videó, tiszta kép (feliratokkal használandó) |
 | `video/solie-conference.mp4` | konferencia-változat, beégetett angol feliratokkal (bárhol lejátszható, külön lejátszó nélkül) |
-| `captions/` | feliratok 27 nyelven (WebVTT és SRT) |
+| `captions/` | feliratok 30 nyelven (WebVTT és SRT) |
 | `build/` | a videót létrehozó szkriptek, hogy újra lehessen renderelni, például a saját hangoddal |
 
 XX
@@ -42,3 +44,4 @@ Apache-2.0 (lásd: LICENSE és NOTICE).
 Verzió: 1.0 · Utolsó frissítés: 21.12.2026
 
 Készítette: Alexandru-Ionuț Chiuță (Alexio)
+

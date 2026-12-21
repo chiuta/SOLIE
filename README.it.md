@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
 
 # SOLIE: un messaggio dalla Romania
 
@@ -8,16 +8,18 @@ Un messaggio video di cinque minuti per la conferenza internazionale «Viksit Bh
 
 > Gli abitanti dei villaggi rumeni di solito non sono chiamati popoli indigeni nel senso dell'ONU. Il video lo dice apertamente e parla di terreno comune, non di equivalenza.
 
+> I sottotitoli e i testi della pagina sono disponibili nelle lingue di tutte le minoranze nazionali ufficialmente riconosciute della Romania: Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый.
+
 **Guarda:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
 ## Contenuto di questo repository
 
 | | |
 |---|---|
-| `index.html` | la pagina con il lettore video e i sottotitoli in 27 lingue |
+| `index.html` | la pagina con il lettore video e i sottotitoli in 30 lingue |
 | `video/solie-web.mp4` | video web, immagine pulita (da usare con i sottotitoli) |
 | `video/solie-conference.mp4` | versione per la conferenza, sottotitoli inglesi incorporati (si riproduce ovunque, senza player speciale) |
-| `captions/` | sottotitoli in 27 lingue (WebVTT e SRT) |
+| `captions/` | sottotitoli in 30 lingue (WebVTT e SRT) |
 | `build/` | gli script che generano il video, per rifarlo, ad esempio con la vostra voce |
 
 XX
@@ -42,3 +44,4 @@ Apache-2.0 (vedi LICENSE e NOTICE).
 Versione: 1.0 · Ultimo aggiornamento: 21.12.2026
 
 Realizzato da Alexandru-Ionuț Chiuță (Alexio)
+

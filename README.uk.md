@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · **Українська** · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · **Українська** · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
 
 # SOLIE
 
@@ -7,6 +7,8 @@
 П'ятихвилинне відеозвернення для міжнародної конференції «Viksit Bharat: Tribal Perspectives and Contributions» у Джаркханді, Індія. Воно розповідає про знання, яке зберігають румунські сільські громади (пастухи, спільні ліси, вишивка й ткацтво, пісні, лікарські рослини та сінокісні луки), і про те, як воно залишається живим.
 
 > Румунських селян зазвичай не називають корінними народами в розумінні ООН. Відео говорить про це відкрито й говорить про спільний ґрунт, а не про тотожність.
+
+> Субтитри й тексти сторінки доступні мовами всіх офіційно визнаних національних меншин Румунії: Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый.
 
 **Дивитися:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
@@ -22,7 +24,7 @@
 
 XX
 
-Розповідь англійською, комп'ютерно згенерованим голосом. Субтитри доступні 27 мовами.
+Розповідь англійською, комп'ютерно згенерованим голосом. Субтитри доступні 30 мовами.
 
 ## Джерела
 
@@ -42,3 +44,4 @@ Apache-2.0 (LICENSE, NOTICE).
 Версія: 1.0 · Останнє оновлення: 21.12.2026
 
 Автор: Alexandru-Ionuț Chiuță (Alexio)
+

@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · **Հայերեն** · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · **Հայերեն** · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
 
 # SOLIE
 
@@ -7,6 +7,8 @@
 Հինգ րոպեանոց տեսաուղերձ Ջհարկհանդում (Հնդկաստան) կայացող «Viksit Bharat: Tribal Perspectives and Contributions» միջազգային համաժողովի համար։ Այն խոսում է այն գիտելիքի մասին, որ կրում են ռումինական գյուղական համայնքները (հովիվներ, համայնական անտառներ, ասեղնագործություն և ջուլհակություն, երգեր, բուժիչ բույսեր և խոտհարքներ), և թե ինչպես է այն պահպանվում։
 
 > Ռումինացի գյուղացիներին սովորաբար ՄԱԿ-ի իմաստով բնիկ ժողովուրդներ չեն անվանում։ Տեսանյութը դա բացեիբաց ասում է և խոսում է ընդհանուր հիմքի, ոչ թե նույնության մասին։
+
+> Ենթագրերն ու էջի տեքստերը հասանելի են Ռումինիայի բոլոր պաշտոնապես ճանաչված ազգային փոքրամասնությունների լեզուներով՝ Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый։
 
 **Դիտել:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
@@ -22,7 +24,7 @@
 
 XX
 
-Ձայնագրությունը անգլերեն է՝ համակարգչային ձայնով։ Ենթագրերը հասանելի են 27 լեզվով։
+Ձայնագրությունը անգլերեն է՝ համակարգչային ձայնով։ Ենթագրերը հասանելի են 30 լեզվով։
 
 ## Աղբյուրներ
 
@@ -42,3 +44,4 @@ Apache-2.0 (LICENSE, NOTICE).
 Տարբերակ: 1.0 · Վերջին թարմացում: 21.12.2026
 
 Պատրաստել է Alexandru-Ionuț Chiuță (Alexio)
+

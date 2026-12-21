@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
 
 # SOLIE: un mensaje desde Rumanía
 
@@ -8,16 +8,18 @@ Un mensaje en vídeo de cinco minutos para la conferencia internacional «Viksit
 
 > A los aldeanos rumanos no se les suele llamar pueblos indígenas en el sentido de la ONU. El vídeo lo dice abiertamente y habla de terreno común, no de equivalencia.
 
+> Los subtítulos y los textos de la página están disponibles en las lenguas de todas las minorías nacionales oficialmente reconocidas de Rumanía: Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый.
+
 **Ver:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
 ## Contenido de este repositorio
 
 | | |
 |---|---|
-| `index.html` | la página con el reproductor de vídeo y subtítulos en 27 idiomas |
+| `index.html` | la página con el reproductor de vídeo y subtítulos en 30 idiomas |
 | `video/solie-web.mp4` | vídeo web, imagen limpia (para usar con subtítulos) |
 | `video/solie-conference.mp4` | versión para la conferencia, subtítulos en inglés incrustados (se reproduce en cualquier sitio, sin reproductor especial) |
-| `captions/` | subtítulos en 27 idiomas (WebVTT y SRT) |
+| `captions/` | subtítulos en 30 idiomas (WebVTT y SRT) |
 | `build/` | los scripts que generan el vídeo, para rehacerlo, por ejemplo con su propia voz |
 
 XX
@@ -42,3 +44,4 @@ Apache-2.0 (véanse LICENSE y NOTICE).
 Versión: 1.0 · Última actualización: 21.12.2026
 
 Hecho por Alexandru-Ionuț Chiuță (Alexio)
+

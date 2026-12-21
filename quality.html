@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#14213d">
+<title>SOLIE: a message from Romania</title>
+<meta name="description" content="A five-minute video message from Romania about community knowledge, with subtitles in 30 languages.">
+<link rel="canonical" href="https://solie.chiuta.ro/quality.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="SOLIE: a message from Romania">
+<meta property="og:description" content="A five-minute video message from Romania about community knowledge, with subtitles in 30 languages.">
+<meta property="og:type" content="video.other">
+<meta property="og:image" content="https://solie.chiuta.ro/video/poster.jpg">
+</head>
+<body data-page="quality">
+<a class="skip" href="#main" data-i="skip">Skip to content</a>
+<div class="strip" aria-hidden="true"></div>
+<header>
+  <nav class="langs" id="langs" dir="ltr" aria-label="Language"><button type="button" lang="en" data-l="en">English</button><button type="button" lang="ro" data-l="ro">Română</button><button type="button" lang="fr" data-l="fr">Français</button><button type="button" lang="it" data-l="it">Italiano</button><button type="button" lang="es" data-l="es">Español</button><button type="button" lang="pt" data-l="pt">Português</button><button type="button" lang="de" data-l="de">Deutsch</button><button type="button" lang="hu" data-l="hu">Magyar</button><button type="button" lang="sq" data-l="sq">Shqip</button><button type="button" lang="hy" data-l="hy">Հայերեն</button><button type="button" lang="bg" data-l="bg">Български</button><button type="button" lang="hr" data-l="hr">Hrvatski</button><button type="button" lang="cs" data-l="cs">Čeština</button><button type="button" lang="el" data-l="el">Ελληνικά</button><button type="button" lang="yi" data-l="yi">ייִדיש ◐</button><button type="button" lang="mk" data-l="mk">Македонски</button><button type="button" lang="pl" data-l="pl">Polski</button><button type="button" lang="rom" data-l="rom">Romani ◐</button><button type="button" lang="ru" data-l="ru">Русский</button><button type="button" lang="sr" data-l="sr">Српски</button><button type="button" lang="sk" data-l="sk">Slovenčina</button><button type="button" lang="tr" data-l="tr">Türkçe</button><button type="button" lang="uk" data-l="uk">Українська</button><button type="button" lang="rue" data-l="rue">Руснацькый ◐</button><button type="button" lang="crh" data-l="crh">Qırımtatarca ◐</button><button type="button" lang="eo" data-l="eo">Esperanto</button><button type="button" lang="la" data-l="la">Latina ◐</button><button type="button" lang="hi" data-l="hi">हिन्दी</button><button type="button" lang="bn" data-l="bn">বাংলা</button><button type="button" lang="sat" data-l="sat">ᱥᱟᱱᱛᱟᱲᱤ ◐</button></nav>
+  <p class="flagnote" id="flag" hidden></p>
+  <h1>SOLIE</h1>
+  <p class="tag" data-i="q_title">Quality and security</p>
+</header>
+<main id="main">
+  <p class="lead" data-i="q_intro">Performance and security indicators of this site: measurements made at build time and checks made right now, in your browser.</p>
+  <h2 data-i="q_lh">Lighthouse scores</h2>
+  <div class="scores" id="scores"></div>
+  <p class="small"><span data-i="q_measured">Measured on</span> <span id="lhdate"></span></p>
+  <h2 data-i="q_live">Live checks (this visit)</h2>
+  <ul class="live" id="live"></ul>
+  <h2 data-i="q_measures">Measures applied</h2>
+  <ul>
+    <li data-i="m1">No cookies, no tracking, no analytics, no scripts or fonts from third parties</li><li data-i="m2">Content Security Policy: scripts and styles only from this domain, no inline script</li><li data-i="m3">Accessibility: skip link, keyboard use, high contrast, adjustable text size, subtitles and transcript</li><li data-i="m4">No libraries or frameworks: static files, rebuilt by scripts</li>
+    <li data-i="m_minor">Subtitles and page texts are available in the languages of all officially recognised national minorities of Romania: Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый.</li>
+  </ul>
+</main>
+<footer>
+  <p><span data-i="made">Made by Alexandru-Ionuț Chiuță (Alexio)</span> · <span data-i="licence">Licence</span>: Apache-2.0 · <span data-i="ver">Version</span> <span id="ver"></span> · <span data-i="upd">Last updated</span>: <span id="date"></span></p>
+  <p><a href="index.html" data-q="index.html">SOLIE</a> · <a href=".well-known/security.txt"><span data-i="m_vuln">Report a vulnerability</span></a> · <a href="https://github.com/chiuta/SOLIE">GitHub</a></p>
+</footer>
+<div class="strip" aria-hidden="true"></div>
+<div class="aa" role="group" aria-label="Accessibility">
+  <button id="fp" type="button">A+</button>
+  <button id="fm" type="button">A−</button>
+  <button id="hc" type="button" aria-pressed="false">◐</button>
+</div>
+<button id="up" type="button">↑</button>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

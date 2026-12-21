@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · **Čeština** · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · **Čeština** · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
 
 # SOLIE
 
@@ -7,6 +7,8 @@ Videopozdrav z Rumunska o vědění komunit.
 Pětiminutový videopozdrav pro mezinárodní konferenci „Viksit Bharat: Tribal Perspectives and Contributions“ v Džhárkhandu v Indii. Mluví o vědění, které nesou rumunské vesnické komunity (pastýři, společné lesy, vyšívání a tkaní, písně, léčivé rostliny a senové louky), a o tom, jak se udržuje naživu.
 
 > Rumunští vesničané se obvykle nenazývají domorodými národy ve smyslu OSN. Video to říká otevřeně a mluví o společné půdě, ne o rovnosti.
+
+> Titulky a texty stránky jsou k dispozici v jazycích všech oficiálně uznaných národnostních menšin Rumunska: Shqip, Հայերեն, Български, Hrvatski, Čeština, Deutsch, Ελληνικά, Magyar, Italiano, ייִדיש, Русский, Македонски, Polski, Romani, Српски, Slovenčina, Qırımtatarca, Türkçe, Українська, Руснацькый.
 
 **Přehrát:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
@@ -22,7 +24,7 @@ Pětiminutový videopozdrav pro mezinárodní konferenci „Viksit Bharat: Triba
 
 XX
 
-Vyprávění je v angličtině, počítačově generovaným hlasem. Titulky jsou k dispozici ve 27 jazycích.
+Vyprávění je v angličtině, počítačově generovaným hlasem. Titulky jsou k dispozici ve 30 jazycích.
 
 ## Zdroje
 
@@ -42,3 +44,4 @@ Apache-2.0 (LICENSE, NOTICE).
 Verze: 1.0 · Poslední aktualizace: 21.12.2026
 
 Vytvořil: Alexandru-Ionuț Chiuță (Alexio)
+
