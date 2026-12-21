@@ -65,13 +65,12 @@ const up=$("#up");addEventListener("scroll",()=>{up.style.display=scrollY>400?"b
 up.addEventListener("click",()=>scrollTo({top:0}));
 
 /* ---------- main page ---------- */
-let subLang=null;
+let subLang=null,subPinned=false;
 function mainLang(user){
   const sub=$("#sub"),tr=$("#tr"),v=$("#v"),u=UI[lang];
   if(!v.currentTime&&v.paused)v.setAttribute("poster",B+"og/"+lang+".jpg");
-  const saved=store("solie-sub");
-  if(user||saved===null||saved===undefined){subLang=lang}else{subLang=saved==="off"?null:saved}
-  if(user)store("solie-sub",lang);
+  if(user)subPinned=false;
+  if(!subPinned)subLang=lang;
   sub.innerHTML="";const o=document.createElement("option");o.value="";o.textContent=u.off;sub.appendChild(o);
   LANGS.forEach(([l,n])=>{const x=document.createElement("option");x.value=l;x.lang=l;x.textContent=n+(S.low.includes(l)?" ◐":"");sub.appendChild(x)});
   sub.value=subLang||"";
@@ -94,12 +93,12 @@ function buildTracks(){
 }
 if(page==="main"){
   const v=$("#v"),sub=$("#sub");
-  sub.addEventListener("change",()=>{subLang=sub.value||null;store("solie-sub",subLang||"off");applyTracks()});
+  sub.addEventListener("change",()=>{subLang=sub.value||null;subPinned=true;applyTracks()});
   const vt=$("#vtts");LANGS.forEach(([l],i)=>{if(i)vt.append(" · ");const a=document.createElement("a");a.href=B+"captions/solie."+l+".vtt";a.textContent=l.toUpperCase();a.download="";vt.appendChild(a)});
   const sl=$("#src");S.sources.forEach(([t,u])=>{const li=document.createElement("li"),a=document.createElement("a");a.href=u;a.textContent=t;a.rel="noopener noreferrer";li.appendChild(a);sl.appendChild(li)});
   const ld=()=>{const e=document.createElement("script");e.src=B+"caps.js";document.body.appendChild(e)};
   if("requestIdleCallback" in window)requestIdleCallback(ld,{timeout:1500});else setTimeout(ld,300);
-  v.addEventListener("loadedmetadata",applyTracks);v.addEventListener("play",applyTracks);v.textTracks.addEventListener("change",()=>{const sh=[...v.textTracks].filter(t=>t.mode==="showing");if(sh.length>1){applyTracks()}else if(sh.length===1&&sh[0].language!==subLang){subLang=sh[0].language;sub.value=subLang;store("solie-sub",subLang)}});setTimeout(applyTracks,300);
+  v.addEventListener("loadedmetadata",applyTracks);v.addEventListener("play",applyTracks);v.textTracks.addEventListener("change",()=>{const sh=[...v.textTracks].filter(t=>t.mode==="showing");if(sh.length>1){applyTracks()}else if(sh.length===1&&sh[0].language!==subLang){subLang=sh[0].language;sub.value=subLang;subPinned=true}});setTimeout(applyTracks,300);
   v.addEventListener("timeupdate",()=>{const t=v.currentTime;let k=-1;S.cues.forEach((c,i)=>{if(t>=c[0]&&t<c[1]+0.4)k=i});
     [...$("#tr").children].forEach((li,i)=>li.classList.toggle("on",i===k))});
 }
