@@ -4,7 +4,7 @@ import cairocffi as cairo
 import numpy as np, soundfile as sf
 
 W, H, FPS = 1920, 1080, 24
-BASE = os.environ.get("SOLIE_BASE", os.path.dirname(os.path.abspath(__file__)))
+BASE = os.environ.get("SOLIE_BASE", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUTD = os.environ.get("SOLIE_OUT", f"{BASE}/out")
 NOCAP = os.environ.get("SOLIE_NOCAP") == "1"
 TIMING = json.load(open(f"{BASE}/audio/timing.json"))
@@ -705,7 +705,7 @@ def main():
     tmp = f"{OUTD}/tmp_{key}.mp4"
     n = int(round(D * FPS))
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-           "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
+           "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", os.environ.get("SOLIE_CRF","20"), "-pix_fmt", "yuv420p", "-r", str(FPS),
            "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-ac", "2", "-t", f"{n / FPS:.4f}", "-f", "mp4", tmp]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(n):
