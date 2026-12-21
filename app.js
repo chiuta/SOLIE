@@ -68,6 +68,7 @@ up.addEventListener("click",()=>scrollTo({top:0}));
 let subLang=null;
 function mainLang(user){
   const sub=$("#sub"),tr=$("#tr"),v=$("#v"),u=UI[lang];
+  if(!v.currentTime&&v.paused)v.setAttribute("poster",B+"og/"+lang+".jpg");
   const saved=store("solie-sub");
   if(user||saved===null||saved===undefined){subLang=lang}else{subLang=saved==="off"?null:saved}
   if(user)store("solie-sub",lang);
