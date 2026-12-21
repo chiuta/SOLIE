@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 # SOLIE: uma mensagem da Roménia
 
@@ -8,19 +8,19 @@ Uma mensagem em vídeo de cinco minutos para a conferência internacional «Viks
 
 > Os aldeões romenos normalmente não são chamados povos indígenas no sentido da ONU. O vídeo diz isso abertamente e fala de terreno comum, não de equivalência.
 
-**Ver:** [https://chiuta.github.io/SOLIE/](https://chiuta.github.io/SOLIE/)
+**Ver:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
 ## Conteúdo deste repositório
 
 | | |
 |---|---|
-| `index.html` | a página com o leitor de vídeo e legendas em 8 idiomas |
+| `index.html` | a página com o leitor de vídeo e legendas em 27 idiomas |
 | `video/solie-web.mp4` | vídeo web, imagem limpa (para usar com legendas) |
 | `video/solie-conference.mp4` | versão para a conferência, legendas em inglês incorporadas (reproduz-se em qualquer lado, sem leitor especial) |
-| `captions/` | legendas em 8 idiomas (WebVTT e SRT) |
+| `captions/` | legendas em 27 idiomas (WebVTT e SRT) |
 | `build/` | os scripts que geram o vídeo, para o refazer, por exemplo com a vossa própria voz |
 
-## Voz e honestidade
+XX
 
 A narração é uma voz gerada por computador (Kokoro). As imagens são desenhadas por código; não há fotografias. Se gravarem a vossa própria voz, podem substituir o áudio e voltar a renderizar com os scripts em build/.
 

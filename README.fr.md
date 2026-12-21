@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 # SOLIE : un message de Roumanie
 
@@ -8,19 +8,19 @@ Un message vidéo de cinq minutes pour la conférence internationale « Viksit B
 
 > Les villageois roumains ne sont généralement pas appelés peuples autochtones au sens de l'ONU. La vidéo le dit ouvertement et parle de terrain d'entente, non d'équivalence.
 
-**Regarder:** [https://chiuta.github.io/SOLIE/](https://chiuta.github.io/SOLIE/)
+**Regarder:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
 ## Contenu de ce dépôt
 
 | | |
 |---|---|
-| `index.html` | la page avec le lecteur vidéo et des sous-titres en 8 langues |
+| `index.html` | la page avec le lecteur vidéo et des sous-titres en 27 langues |
 | `video/solie-web.mp4` | vidéo web, image sans texte incrusté (à utiliser avec les sous-titres) |
 | `video/solie-conference.mp4` | version conférence, sous-titres anglais incrustés (se lit partout, sans lecteur spécial) |
-| `captions/` | sous-titres en 8 langues (WebVTT et SRT) |
+| `captions/` | sous-titres en 27 langues (WebVTT et SRT) |
 | `build/` | les scripts qui génèrent la vidéo, pour la refaire, par exemple avec votre propre voix |
 
-## Voix et honnêteté
+XX
 
 La narration est une voix générée par ordinateur (Kokoro). Les images sont dessinées par du code ; il n'y a pas de photographies. Si vous enregistrez votre propre voix, vous pouvez remplacer le son et refaire le rendu avec les scripts de build/.
 

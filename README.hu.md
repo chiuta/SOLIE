@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar** · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 # SOLIE: üzenet Romániából
 
@@ -8,19 +8,19 @@ Videóüzenet Romániából a közösségi tudásról.
 
 > A román falusiakat az ENSZ értelmében általában nem nevezik őslakos népeknek. A videó ezt nyíltan kimondja, és közös alapról beszél, nem azonosságról.
 
-**Megtekintés:** [https://chiuta.github.io/SOLIE/](https://chiuta.github.io/SOLIE/)
+**Megtekintés:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
 ## A tárhely tartalma
 
 | | |
 |---|---|
-| `index.html` | az oldal videólejátszóval és 8 nyelvű felirattal |
+| `index.html` | az oldal videólejátszóval és 27 nyelvű felirattal |
 | `video/solie-web.mp4` | webes videó, tiszta kép (feliratokkal használandó) |
 | `video/solie-conference.mp4` | konferencia-változat, beégetett angol feliratokkal (bárhol lejátszható, külön lejátszó nélkül) |
-| `captions/` | feliratok 8 nyelven (WebVTT és SRT) |
+| `captions/` | feliratok 27 nyelven (WebVTT és SRT) |
 | `build/` | a videót létrehozó szkriptek, hogy újra lehessen renderelni, például a saját hangoddal |
 
-## Hang és őszinteség
+XX
 
 A narráció számítógéppel generált hang (Kokoro). A képeket kód rajzolja; nincsenek fényképek. Ha saját hangot vesztek fel, kicserélheted a hangsávot, és a build/ szkriptjeivel újra renderelheted.
 

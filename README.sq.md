@@ -1,0 +1,44 @@
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · **Shqip** · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+
+# SOLIE
+
+Një mesazh video nga Rumania për dijen e bashkësive.
+
+Një mesazh video pesë-minutësh për konferencën ndërkombëtare «Viksit Bharat: Tribal Perspectives and Contributions» në Jharkhand, Indi. Flet për dijen që mbartin bashkësitë e fshatrave rumune (barinj, pyje të përbashkëta, qëndisje dhe endje, këngë, bimë shëruese dhe livadhe sane) dhe për mënyrën si mbahet e gjallë.
+
+> Fshatarët rumunë zakonisht nuk quhen popuj autoktonë në kuptimin e OKB-së. Videoja e thotë hapur dhe flet për tokë të përbashkët, jo për barazim.
+
+**Shiko:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
+
+## Shkarkime
+
+| | |
+|---|---|
+| `index.html` | Shiko |
+| `video/solie-web.mp4` | Video për ueb (pamje e pastër, titra të zgjedhshme) |
+| `video/solie-conference.mp4` | Versioni për konferencën (titra anglisht të ngulitura, për projektim pa luajtës) |
+| `captions/` | Skedarë titrash |
+| `build/` | build/ (Python, cairo, Kokoro, ffmpeg) |
+
+XX
+
+Rrëfimi është në anglisht, me një zë të krijuar nga kompjuteri. Titrat janë në 27 gjuhë.
+
+## Burimet
+
+- [Conference](https://www.kuru.in/iks)
+- [UNESCO (Romania): Transhumance, 2023](https://www.cnr-unesco.ro/en/activity/transhumance-the-tenth-element-of-intangible-heritage-inscribed-on-the-unesco-list)
+- [UNESCO: the ia blouse, 2022](https://ich.unesco.org/en/RL/the-art-of-the-traditional-blouse-with-embroidery-on-the-shoulder-altita-an-element-of-cultural-identity-in-romania-and-the-republic-of-moldova-01861)
+- [Romania-Insider: wall carpets, UNESCO 2016](https://www.romania-insider.com/life/romanias-traditional-wall-carpet-craftsmanship-unescos-intangible-cultural-heritage-list)
+- [Agerpres: Census 2021](https://agerpres.ro/english/2022/12/30/census-2021-romania-counts-for-19-05-million-people-demographic-aging-process-has-deepened--1036816)
+- [Obștea forest commons (Vrancea)](https://countercurrents.org/2016/10/the-role-of-memory-and-identity-in-the-obstea-forest-commons-of-romania/)
+- [Commons in Olt Land (MDPI)](https://www.mdpi.com/2071-1050/13/14/8012)
+- [Making hay in Transylvania (ARC2020)](https://www.arc2020.eu/romania-making-hay-in-transylvania/)
+
+## Licenca
+
+Apache-2.0 (LICENSE, NOTICE).
+
+Versioni: 1.0 · Përditësuar së fundi: 21.12.2026
+
+Realizuar nga Alexandru-Ionuț Chiuță (Alexio)

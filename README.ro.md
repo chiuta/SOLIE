@@ -1,4 +1,4 @@
-[English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 # SOLIE: un mesaj din România
 
@@ -8,19 +8,19 @@ Un mesaj video de cinci minute pentru conferința internațională „Viksit Bha
 
 > Sătenii români nu sunt numiți de obicei popoare indigene în sensul ONU. Filmul spune deschis acest lucru și vorbește despre teren comun, nu despre echivalență.
 
-**Vizionează:** [https://chiuta.github.io/SOLIE/](https://chiuta.github.io/SOLIE/)
+**Vizionează:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
 ## Ce conține acest depozit
 
 | | |
 |---|---|
-| `index.html` | pagina cu playerul video și subtitrări în 8 limbi |
+| `index.html` | pagina cu playerul video și subtitrări în 27 limbi |
 | `video/solie-web.mp4` | video web, imagine curată (de folosit cu subtitrări) |
 | `video/solie-conference.mp4` | versiunea pentru conferință, cu subtitrări englezești încorporate (se redă oriunde, fără player special) |
-| `captions/` | subtitrări în 8 limbi (WebVTT și SRT) |
+| `captions/` | subtitrări în 27 limbi (WebVTT și SRT) |
 | `build/` | scripturile care generează filmul, ca să-l poți randa din nou, de exemplu cu vocea ta |
 
-## Voce și sinceritate
+XX
 
 Naratorul este o voce generată de calculator (Kokoro). Imaginile sunt desenate prin cod; nu există fotografii. Dacă îți înregistrezi propria voce, poți înlocui sunetul și randa din nou cu scripturile din build/.
 

@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 # SOLIE: un mensaje desde Rumanía
 
@@ -8,19 +8,19 @@ Un mensaje en vídeo de cinco minutos para la conferencia internacional «Viksit
 
 > A los aldeanos rumanos no se les suele llamar pueblos indígenas en el sentido de la ONU. El vídeo lo dice abiertamente y habla de terreno común, no de equivalencia.
 
-**Ver:** [https://chiuta.github.io/SOLIE/](https://chiuta.github.io/SOLIE/)
+**Ver:** [https://solie.chiuta.ro/](https://solie.chiuta.ro/)
 
 ## Contenido de este repositorio
 
 | | |
 |---|---|
-| `index.html` | la página con el reproductor de vídeo y subtítulos en 8 idiomas |
+| `index.html` | la página con el reproductor de vídeo y subtítulos en 27 idiomas |
 | `video/solie-web.mp4` | vídeo web, imagen limpia (para usar con subtítulos) |
 | `video/solie-conference.mp4` | versión para la conferencia, subtítulos en inglés incrustados (se reproduce en cualquier sitio, sin reproductor especial) |
-| `captions/` | subtítulos en 8 idiomas (WebVTT y SRT) |
+| `captions/` | subtítulos en 27 idiomas (WebVTT y SRT) |
 | `build/` | los scripts que generan el vídeo, para rehacerlo, por ejemplo con su propia voz |
 
-## Voz y honestidad
+XX
 
 La narración es una voz generada por ordenador (Kokoro). Las imágenes están dibujadas por código; no hay fotografías. Si graban su propia voz, pueden sustituir el audio y volver a renderizar con los scripts de build/.
 
