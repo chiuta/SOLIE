@@ -1,6 +1,6 @@
 "use strict";
 (function(){
-const S=window.SOLIE, UI=S.ui, LANGS=S.langs, page=document.body.dataset.page, B=document.body.dataset.base||"", FIXED=document.body.dataset.lang||"";
+const S=window.SOLIE, UI=S.ui, LANGS=S.langs, page=document.body.dataset.page, B=document.body.dataset.base||"", BASE=new URL(B||"./",location.href), FIXED=document.body.dataset.lang||"";
 const $=s=>document.querySelector(s);
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 const RTL={yi:1,ur:1};
@@ -9,7 +9,7 @@ const nav=$("#langs");
 const lb=$("#langbtn");
 function toggleNav(o){nav.classList.toggle("open",o);lb.setAttribute("aria-expanded",String(o))}
 lb.addEventListener("click",()=>toggleNav(!nav.classList.contains("open")));
-nav.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.l,true);toggleNav(false);try{if(page==="main"&&/^https?:/.test(location.protocol))history.replaceState(null,"",B+(b.dataset.l==="en"?(B?"../":"./"):b.dataset.l+"/")+location.hash)}catch(e){}}));
+nav.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.l,true);toggleNav(false);try{if(/^https?:/.test(location.protocol))history.replaceState(null,"",new URL((b.dataset.l==="en"?"":b.dataset.l+"/")+(page==="quality"?"quality.html":""),BASE).pathname+location.hash)}catch(e){}}));
 addEventListener("keydown",e=>{if(e.key==="Escape"&&nav.classList.contains("open")){toggleNav(false);lb.focus()}});
 function fill(){
   const u=UI[lang];
@@ -68,7 +68,7 @@ up.addEventListener("click",()=>scrollTo({top:0}));
 let subLang=null,subPinned=false;
 function mainLang(user){
   const sub=$("#sub"),tr=$("#tr"),v=$("#v"),u=UI[lang];
-  if(!v.currentTime&&v.paused)v.setAttribute("poster",B+"og/"+lang+".jpg");
+  if(!v.currentTime&&v.paused)v.setAttribute("poster",new URL("og/"+lang+".jpg",BASE).href);
   if(user)subPinned=false;
   if(!subPinned)subLang=lang;
   sub.innerHTML="";const o=document.createElement("option");o.value="";o.textContent=u.off;sub.appendChild(o);
@@ -94,9 +94,9 @@ function buildTracks(){
 if(page==="main"){
   const v=$("#v"),sub=$("#sub");
   sub.addEventListener("change",()=>{subLang=sub.value||null;subPinned=true;applyTracks()});
-  const vt=$("#vtts");LANGS.forEach(([l],i)=>{if(i)vt.append(" · ");const a=document.createElement("a");a.href=B+"captions/solie."+l+".vtt";a.textContent=l.toUpperCase();a.download="";vt.appendChild(a)});
+  const vt=$("#vtts");LANGS.forEach(([l],i)=>{if(i)vt.append(" · ");const a=document.createElement("a");a.href=new URL("captions/solie."+l+".vtt",BASE).href;a.textContent=l.toUpperCase();a.download="";vt.appendChild(a)});
   const sl=$("#src");S.sources.forEach(([t,u])=>{const li=document.createElement("li"),a=document.createElement("a");a.href=u;a.textContent=t;a.rel="noopener noreferrer";li.appendChild(a);sl.appendChild(li)});
-  const ld=()=>{const e=document.createElement("script");e.src=B+"caps.js";document.body.appendChild(e)};
+  const ld=()=>{const e=document.createElement("script");e.src=new URL("caps.js",BASE).href;document.body.appendChild(e)};
   if("requestIdleCallback" in window)requestIdleCallback(ld,{timeout:1500});else setTimeout(ld,300);
   v.addEventListener("loadedmetadata",applyTracks);v.addEventListener("play",applyTracks);v.textTracks.addEventListener("change",()=>{const sh=[...v.textTracks].filter(t=>t.mode==="showing");if(sh.length>1){applyTracks()}else if(sh.length===1&&sh[0].language!==subLang){subLang=sh[0].language;sub.value=subLang;subPinned=true}});setTimeout(applyTracks,300);
   v.addEventListener("timeupdate",()=>{const t=v.currentTime;let k=-1;S.cues.forEach((c,i)=>{if(t>=c[0]&&t<c[1]+0.4)k=i});
