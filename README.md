@@ -47,4 +47,4 @@ Made by Alexandru-Ionuț Chiuță (Alexio)
 
 
 ---
-Notes: Jews → Yiddish (Hebrew is not included); Tatars → Crimean Tatar; Lipovans → Russian; Roma → Romani. All translations are machine translations, not reviewed by native speakers (weakest: Santali, Odia, Assamese, Romani, Rusyn, Crimean Tatar, Yiddish, Latin). Hindi, Bengali and Santali were added for the conference region; Mundari, Ho, Kurukh and Nagpuri are missing (see CONTRIBUTING.md). Quality page: https://solie.chiuta.ro/quality.html
+Per-language pages: https://solie.chiuta.ro/<code>/ (e.g. /ro/, /hi/), each with its own Open Graph / Twitter preview image in `og/` (made by `build/og_gen.py`) and share buttons. Notes: Jews → Yiddish (Hebrew is not included); Tatars → Crimean Tatar; Lipovans → Russian; Roma → Romani. All translations are machine translations, not reviewed by native speakers (weakest: Santali, Odia, Assamese, Romani, Rusyn, Crimean Tatar, Yiddish, Latin). Hindi, Bengali and Santali were added for the conference region; Mundari, Ho, Kurukh and Nagpuri are missing (see CONTRIBUTING.md). Quality page: https://solie.chiuta.ro/quality.html

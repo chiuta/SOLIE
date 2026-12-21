@@ -47,4 +47,4 @@ Realizat de Alexandru-Ionuț Chiuță (Alexio)
 
 
 ---
-Note: evreii → idiș (ebraica nu este inclusă); tătarii → tătara crimeeană; lipovenii → rusa; romii → romani. Toate traducerile sunt automate, nerevizuite de vorbitori nativi (cele mai slabe: santali, odia, asameză, romani, rusină, tătara crimeeană, idiș, latină). Hindi, bengali și santali au fost adăugate pentru regiunea conferinței; lipsesc mundari, ho, kurukh și nagpuri (vezi CONTRIBUTING.md). Pagina de calitate: https://solie.chiuta.ro/quality.html
+Pagini pe limbă: https://solie.chiuta.ro/<cod>/ (de exemplu /ro/, /hi/), fiecare cu imagine proprie de previzualizare Open Graph / Twitter în `og/` (generată de `build/og_gen.py`) și butoane de distribuire. Note: evreii → idiș (ebraica nu este inclusă); tătarii → tătara crimeeană; lipovenii → rusa; romii → romani. Toate traducerile sunt automate, nerevizuite de vorbitori nativi (cele mai slabe: santali, odia, asameză, romani, rusină, tătara crimeeană, idiș, latină). Hindi, bengali și santali au fost adăugate pentru regiunea conferinței; lipsesc mundari, ho, kurukh și nagpuri (vezi CONTRIBUTING.md). Pagina de calitate: https://solie.chiuta.ro/quality.html
