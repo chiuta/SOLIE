@@ -1,0 +1,44 @@
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+
+# SOLIE: uma mensagem da Roménia
+
+Uma mensagem em vídeo da Roménia sobre o conhecimento comunitário.
+
+Uma mensagem em vídeo de cinco minutos para a conferência internacional «Viksit Bharat: Tribal Perspectives and Contributions» em Jharkhand, na Índia. Fala do conhecimento que as comunidades das aldeias romenas carregam (pastores, florestas comunitárias, bordado e tecelagem, canções, plantas medicinais e prados de feno) e de como esse conhecimento se mantém vivo.
+
+> Os aldeões romenos normalmente não são chamados povos indígenas no sentido da ONU. O vídeo diz isso abertamente e fala de terreno comum, não de equivalência.
+
+**Ver:** [https://chiuta.github.io/SOLIE/](https://chiuta.github.io/SOLIE/)
+
+## Conteúdo deste repositório
+
+| | |
+|---|---|
+| `index.html` | a página com o leitor de vídeo e legendas em 8 idiomas |
+| `video/solie-web.mp4` | vídeo web, imagem limpa (para usar com legendas) |
+| `video/solie-conference.mp4` | versão para a conferência, legendas em inglês incorporadas (reproduz-se em qualquer lado, sem leitor especial) |
+| `captions/` | legendas em 8 idiomas (WebVTT e SRT) |
+| `build/` | os scripts que geram o vídeo, para o refazer, por exemplo com a vossa própria voz |
+
+## Voz e honestidade
+
+A narração é uma voz gerada por computador (Kokoro). As imagens são desenhadas por código; não há fotografias. Se gravarem a vossa própria voz, podem substituir o áudio e voltar a renderizar com os scripts em build/.
+
+## Fontes
+
+- [Conference](https://www.kuru.in/iks)
+- [UNESCO (Romania): Transhumance, 2023](https://www.cnr-unesco.ro/en/activity/transhumance-the-tenth-element-of-intangible-heritage-inscribed-on-the-unesco-list)
+- [UNESCO: the ia blouse, 2022](https://ich.unesco.org/en/RL/the-art-of-the-traditional-blouse-with-embroidery-on-the-shoulder-altita-an-element-of-cultural-identity-in-romania-and-the-republic-of-moldova-01861)
+- [Romania-Insider: wall carpets, UNESCO 2016](https://www.romania-insider.com/life/romanias-traditional-wall-carpet-craftsmanship-unescos-intangible-cultural-heritage-list)
+- [Agerpres: Census 2021](https://agerpres.ro/english/2022/12/30/census-2021-romania-counts-for-19-05-million-people-demographic-aging-process-has-deepened--1036816)
+- [Obștea forest commons (Vrancea)](https://countercurrents.org/2016/10/the-role-of-memory-and-identity-in-the-obstea-forest-commons-of-romania/)
+- [Commons in Olt Land (MDPI)](https://www.mdpi.com/2071-1050/13/14/8012)
+- [Making hay in Transylvania (ARC2020)](https://www.arc2020.eu/romania-making-hay-in-transylvania/)
+
+## Licença
+
+Apache-2.0 (ver LICENSE e NOTICE).
+
+Versão: 1.0 · Última atualização: 21.12.2026
+
+Feito por Alexandru-Ionuț Chiuță (Alexio)

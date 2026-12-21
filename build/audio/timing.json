@@ -1,0 +1,318 @@
+{
+ "greet": [
+  {
+   "cap": "Johar! Namaste! Warm greetings to all of you in Jharkhand, from Romania.",
+   "wav": "greet_0.wav",
+   "dur": 5.034666666666666,
+   "sr": 24000
+  },
+  {
+   "cap": "Romania is a country in south-eastern Europe, almost six thousand kilometres from where you are sitting.",
+   "wav": "greet_1.wav",
+   "dur": 6.741333333333333,
+   "sr": 24000
+  },
+  {
+   "cap": "I'm sorry I couldn't make the journey myself. So this little video will have to travel for me.",
+   "wav": "greet_2.wav",
+   "dur": 5.632,
+   "sr": 24000
+  },
+  {
+   "cap": "For a few minutes, I'd like to tell you about the people of Romania, and the knowledge they carry: in their villages, in their mountains, and in their hands.",
+   "wav": "greet_3.wav",
+   "dur": 8.661333333333333,
+   "sr": 24000
+  }
+ ],
+ "land": [
+  {
+   "cap": "Romania curves around the Carpathian Mountains. And the great Danube river ends its long journey here, spreading into a delta before it meets the Black Sea.",
+   "wav": "land_0.wav",
+   "dur": 9.813333333333333,
+   "sr": 24000
+  },
+  {
+   "cap": "More than nineteen million people live there. Most speak Romanian, a language that comes from Latin.",
+   "wav": "land_1.wav",
+   "dur": 6.208,
+   "sr": 24000
+  },
+  {
+   "cap": "But there are also Hungarians, about a million of them, and Roma, Germans, Ukrainians, Lipovans, Tatars, Turks, and more.",
+   "wav": "land_2.wav",
+   "dur": 8.149333333333333,
+   "sr": 24000
+  },
+  {
+   "cap": "Every community has its own language, its own songs, its own ways of knowing.",
+   "wav": "land_3.wav",
+   "dur": 5.056,
+   "sr": 24000
+  }
+ ],
+ "honest": [
+  {
+   "cap": "Now, let me be honest with you about something.",
+   "wav": "honest_0.wav",
+   "dur": 2.517333333333333,
+   "sr": 24000
+  },
+  {
+   "cap": "In the language of the United Nations, Romania's villagers are not usually called indigenous peoples.",
+   "wav": "honest_1.wav",
+   "dur": 6.848,
+   "sr": 24000
+  },
+  {
+   "cap": "Your communities have your own histories, your own struggles, and your own rights. I won't pretend they are the same as those of Romanian villagers.",
+   "wav": "honest_2.wav",
+   "dur": 9.130666666666666,
+   "sr": 24000
+  },
+  {
+   "cap": "But Romanian villages do hold knowledge that no university ever taught: knowledge passed on by doing, by family, and by community.",
+   "wav": "honest_3.wav",
+   "dur": 9.002666666666666,
+   "sr": 24000
+  },
+  {
+   "cap": "That is the common ground I'd like to share with you today.",
+   "wav": "honest_4.wav",
+   "dur": 3.648,
+   "sr": 24000
+  }
+ ],
+ "shepherds": [
+  {
+   "cap": "Let's start with the shepherds.",
+   "wav": "shepherds_0.wav",
+   "dur": 1.664,
+   "sr": 24000
+  },
+  {
+   "cap": "For centuries, Romanian shepherds have walked their flocks up to the mountain pastures in summer, and back down to the villages for winter. Following the grass, and the seasons.",
+   "wav": "shepherds_1.wav",
+   "dur": 10.197333333333333,
+   "sr": 24000
+  },
+  {
+   "cap": "They read the weather. They know every plant, every animal, every path.",
+   "wav": "shepherds_2.wav",
+   "dur": 4.266666666666667,
+   "sr": 24000
+  },
+  {
+   "cap": "In December 2023, UNESCO recognised this seasonal journey, called transhumance, as living heritage, together with several other countries.",
+   "wav": "shepherds_3.wav",
+   "dur": 9.6,
+   "sr": 24000
+  },
+  {
+   "cap": "It is knowledge you walk, not knowledge you write.",
+   "wav": "shepherds_4.wav",
+   "dur": 2.8373333333333335,
+   "sr": 24000
+  }
+ ],
+ "forest": [
+  {
+   "cap": "Next, the forests.",
+   "wav": "forest_0.wav",
+   "dur": 1.3866666666666667,
+   "sr": 24000
+  },
+  {
+   "cap": "In the Vrancea mountains, villagers have looked after their forests together, as a commons, in a tradition called ob\u0219tea, for centuries.",
+   "wav": "forest_1.wav",
+   "dur": 8.917333333333334,
+   "sr": 24000
+  },
+  {
+   "cap": "The forest doesn't belong to one family. It belongs to the whole community.",
+   "wav": "forest_2.wav",
+   "dur": 4.949333333333334,
+   "sr": 24000
+  },
+  {
+   "cap": "Under communism, the state took these commons away. When communism fell, the villages worked hard to get them back.",
+   "wav": "forest_3.wav",
+   "dur": 7.1466666666666665,
+   "sr": 24000
+  },
+  {
+   "cap": "For them, a forest is more than timber. It is memory. It is who they are.",
+   "wav": "forest_4.wav",
+   "dur": 4.714666666666667,
+   "sr": 24000
+  }
+ ],
+ "women": [
+  {
+   "cap": "Then, the women.",
+   "wav": "women_0.wav",
+   "dur": 1.1946666666666668,
+   "sr": 24000
+  },
+  {
+   "cap": "In Romanian villages, girls learned to weave and to embroider from their mothers and grandmothers.",
+   "wav": "women_1.wav",
+   "dur": 5.994666666666666,
+   "sr": 24000
+  },
+  {
+   "cap": "The patterns on a traditional blouse, called an ia, often show which region, even which village, it comes from.",
+   "wav": "women_2.wav",
+   "dur": 7.168,
+   "sr": 24000
+  },
+  {
+   "cap": "Woven wall carpets were made for a bride's dowry.",
+   "wav": "women_3.wav",
+   "dur": 3.2213333333333334,
+   "sr": 24000
+  },
+  {
+   "cap": "UNESCO has recognised both crafts, shared with Romania's neighbour, the Republic of Moldova.",
+   "wav": "women_4.wav",
+   "dur": 6.293333333333333,
+   "sr": 24000
+  },
+  {
+   "cap": "Every pattern is a kind of language, if you know how to read it.",
+   "wav": "women_5.wav",
+   "dur": 3.712,
+   "sr": 24000
+  }
+ ],
+ "songs": [
+  {
+   "cap": "Knowledge also lives in song, in dance, and in craft.",
+   "wav": "songs_0.wav",
+   "dur": 3.712,
+   "sr": 24000
+  },
+  {
+   "cap": "The doina is a sung poem, free in rhythm, full of longing.",
+   "wav": "songs_1.wav",
+   "dur": 4.01,
+   "sr": 24000
+  },
+  {
+   "cap": "The c\u0103lu\u0219 is a ritual dance, performed by groups of men, handed down from generation to generation.",
+   "wav": "songs_2.wav",
+   "dur": 7.145583333333334,
+   "sr": 24000
+  },
+  {
+   "cap": "And in Horezu, potters still paint clay with patterns taught inside their families.",
+   "wav": "songs_3.wav",
+   "dur": 4.992,
+   "sr": 24000
+  },
+  {
+   "cap": "All three are on UNESCO's list of living heritage.",
+   "wav": "songs_4.wav",
+   "dur": 3.6266666666666665,
+   "sr": 24000
+  }
+ ],
+ "plants": [
+  {
+   "cap": "And then there is the knowledge of the land itself.",
+   "wav": "plants_0.wav",
+   "dur": 3.0933333333333333,
+   "sr": 24000
+  },
+  {
+   "cap": "Village healers know which herb is for which illness, and which wild plants and mushrooms are safe to eat.",
+   "wav": "plants_1.wav",
+   "dur": 6.293333333333333,
+   "sr": 24000
+  },
+  {
+   "cap": "In parts of Transylvania, many farmers still cut their hay meadows with a scythe, late in summer. And those meadows are alive with wildflowers and butterflies.",
+   "wav": "plants_2.wav",
+   "dur": 10.176,
+   "sr": 24000
+  }
+ ],
+ "fragile": [
+  {
+   "cap": "But this knowledge is fragile.",
+   "wav": "fragile_0.wav",
+   "dur": 2.176,
+   "sr": 24000
+  },
+  {
+   "cap": "Millions of Romanians have gone abroad to work. Many villages are growing old. And some young people think the old ways are backward.",
+   "wav": "fragile_1.wav",
+   "dur": 8.234666666666667,
+   "sr": 24000
+  },
+  {
+   "cap": "Yet there is a revival too: village museums, craft schools, festivals, and grandmothers teaching children to weave.",
+   "wav": "fragile_2.wav",
+   "dur": 7.317333333333333,
+   "sr": 24000
+  },
+  {
+   "cap": "Communities, researchers and schools are working together. Just like your conference.",
+   "wav": "fragile_3.wav",
+   "dur": 4.928,
+   "sr": 24000
+  }
+ ],
+ "lessons": [
+  {
+   "cap": "So what would I take from Romania's villages? Three small lessons.",
+   "wav": "lessons_0.wav",
+   "dur": 4.181333333333333,
+   "sr": 24000
+  },
+  {
+   "cap": "One. Knowledge lives in practice. It survives only where people use it.",
+   "wav": "lessons_1.wav",
+   "dur": 4.586666666666667,
+   "sr": 24000
+  },
+  {
+   "cap": "Two. Communities need rights over their land and forests, or the knowledge loses its home.",
+   "wav": "lessons_2.wav",
+   "dur": 5.418666666666667,
+   "sr": 24000
+  },
+  {
+   "cap": "Three. Elders and young people have to meet, or the chain breaks.",
+   "wav": "lessons_3.wav",
+   "dur": 3.7973333333333334,
+   "sr": 24000
+  }
+ ],
+ "close": [
+  {
+   "cap": "To the tribal elders, scholars and students gathered in Jharkhand, the Santal, Munda, Oraon, Ho, and so many others:",
+   "wav": "close_0.wav",
+   "dur": 7.594666666666667,
+   "sr": 24000
+  },
+  {
+   "cap": "thank you for keeping your knowledge alive, and for sharing it.",
+   "wav": "close_1.wav",
+   "dur": 3.4133333333333336,
+   "sr": 24000
+  },
+  {
+   "cap": "We in Romania would love to learn from you, and to stay in touch.",
+   "wav": "close_2.wav",
+   "dur": 4.245333333333333,
+   "sr": 24000
+  },
+  {
+   "cap": "Johar, namaste, and thank you. Mul\u021bumesc.",
+   "wav": "close_3.wav",
+   "dur": 3.2,
+   "sr": 24000
+  }
+ ]
+}

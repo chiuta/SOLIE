@@ -1,0 +1,44 @@
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
+
+# SOLIE: üzenet Romániából
+
+Videóüzenet Romániából a közösségi tudásról.
+
+Ötperces videóüzenet a jharkhandi (India) „Viksit Bharat: Tribal Perspectives and Contributions” nemzetközi konferenciára. A román falusi közösségek tudásáról szól (pásztorok, közösségi erdők, hímzés és szövés, dalok, gyógynövények és kaszálórétek), és arról, hogyan marad életben ez a tudás.
+
+> A román falusiakat az ENSZ értelmében általában nem nevezik őslakos népeknek. A videó ezt nyíltan kimondja, és közös alapról beszél, nem azonosságról.
+
+**Megtekintés:** [https://chiuta.github.io/SOLIE/](https://chiuta.github.io/SOLIE/)
+
+## A tárhely tartalma
+
+| | |
+|---|---|
+| `index.html` | az oldal videólejátszóval és 8 nyelvű felirattal |
+| `video/solie-web.mp4` | webes videó, tiszta kép (feliratokkal használandó) |
+| `video/solie-conference.mp4` | konferencia-változat, beégetett angol feliratokkal (bárhol lejátszható, külön lejátszó nélkül) |
+| `captions/` | feliratok 8 nyelven (WebVTT és SRT) |
+| `build/` | a videót létrehozó szkriptek, hogy újra lehessen renderelni, például a saját hangoddal |
+
+## Hang és őszinteség
+
+A narráció számítógéppel generált hang (Kokoro). A képeket kód rajzolja; nincsenek fényképek. Ha saját hangot vesztek fel, kicserélheted a hangsávot, és a build/ szkriptjeivel újra renderelheted.
+
+## Források
+
+- [Conference](https://www.kuru.in/iks)
+- [UNESCO (Romania): Transhumance, 2023](https://www.cnr-unesco.ro/en/activity/transhumance-the-tenth-element-of-intangible-heritage-inscribed-on-the-unesco-list)
+- [UNESCO: the ia blouse, 2022](https://ich.unesco.org/en/RL/the-art-of-the-traditional-blouse-with-embroidery-on-the-shoulder-altita-an-element-of-cultural-identity-in-romania-and-the-republic-of-moldova-01861)
+- [Romania-Insider: wall carpets, UNESCO 2016](https://www.romania-insider.com/life/romanias-traditional-wall-carpet-craftsmanship-unescos-intangible-cultural-heritage-list)
+- [Agerpres: Census 2021](https://agerpres.ro/english/2022/12/30/census-2021-romania-counts-for-19-05-million-people-demographic-aging-process-has-deepened--1036816)
+- [Obștea forest commons (Vrancea)](https://countercurrents.org/2016/10/the-role-of-memory-and-identity-in-the-obstea-forest-commons-of-romania/)
+- [Commons in Olt Land (MDPI)](https://www.mdpi.com/2071-1050/13/14/8012)
+- [Making hay in Transylvania (ARC2020)](https://www.arc2020.eu/romania-making-hay-in-transylvania/)
+
+## Licenc
+
+Apache-2.0 (lásd: LICENSE és NOTICE).
+
+Verzió: 1.0 · Utolsó frissítés: 21.12.2026
+
+Készítette: Alexandru-Ionuț Chiuță (Alexio)

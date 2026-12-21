@@ -1,0 +1,44 @@
+[English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+
+# SOLIE: un mesaj din România
+
+Un mesaj video din România despre cunoașterea comunităților.
+
+Un mesaj video de cinci minute pentru conferința internațională „Viksit Bharat: Tribal Perspectives and Contributions” din Jharkhand, India. Vorbește despre cunoașterea pe care o poartă comunitățile satelor românești (ciobani, păduri comunitare, broderie și țesut, cântece, plante de leac și fânețe) și despre cum este ținută vie.
+
+> Sătenii români nu sunt numiți de obicei popoare indigene în sensul ONU. Filmul spune deschis acest lucru și vorbește despre teren comun, nu despre echivalență.
+
+**Vizionează:** [https://chiuta.github.io/SOLIE/](https://chiuta.github.io/SOLIE/)
+
+## Ce conține acest depozit
+
+| | |
+|---|---|
+| `index.html` | pagina cu playerul video și subtitrări în 8 limbi |
+| `video/solie-web.mp4` | video web, imagine curată (de folosit cu subtitrări) |
+| `video/solie-conference.mp4` | versiunea pentru conferință, cu subtitrări englezești încorporate (se redă oriunde, fără player special) |
+| `captions/` | subtitrări în 8 limbi (WebVTT și SRT) |
+| `build/` | scripturile care generează filmul, ca să-l poți randa din nou, de exemplu cu vocea ta |
+
+## Voce și sinceritate
+
+Naratorul este o voce generată de calculator (Kokoro). Imaginile sunt desenate prin cod; nu există fotografii. Dacă îți înregistrezi propria voce, poți înlocui sunetul și randa din nou cu scripturile din build/.
+
+## Surse
+
+- [Conference](https://www.kuru.in/iks)
+- [UNESCO (Romania): Transhumance, 2023](https://www.cnr-unesco.ro/en/activity/transhumance-the-tenth-element-of-intangible-heritage-inscribed-on-the-unesco-list)
+- [UNESCO: the ia blouse, 2022](https://ich.unesco.org/en/RL/the-art-of-the-traditional-blouse-with-embroidery-on-the-shoulder-altita-an-element-of-cultural-identity-in-romania-and-the-republic-of-moldova-01861)
+- [Romania-Insider: wall carpets, UNESCO 2016](https://www.romania-insider.com/life/romanias-traditional-wall-carpet-craftsmanship-unescos-intangible-cultural-heritage-list)
+- [Agerpres: Census 2021](https://agerpres.ro/english/2022/12/30/census-2021-romania-counts-for-19-05-million-people-demographic-aging-process-has-deepened--1036816)
+- [Obștea forest commons (Vrancea)](https://countercurrents.org/2016/10/the-role-of-memory-and-identity-in-the-obstea-forest-commons-of-romania/)
+- [Commons in Olt Land (MDPI)](https://www.mdpi.com/2071-1050/13/14/8012)
+- [Making hay in Transylvania (ARC2020)](https://www.arc2020.eu/romania-making-hay-in-transylvania/)
+
+## Licență
+
+Apache-2.0 (vezi LICENSE și NOTICE).
+
+Versiune: 1.0 · Ultima actualizare: 21.12.2026
+
+Realizat de Alexandru-Ionuț Chiuță (Alexio)

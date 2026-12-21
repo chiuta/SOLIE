@@ -1,0 +1,87 @@
+# v2 - spoken style. Each sentence: (caption_text, tts_text). tts_text uses phonetic respelling.
+def S(a, b=None): return (a, b if b is not None else a)
+
+SCENES = [
+ ("greet", [
+  S("Johar! Namaste! Warm greetings to all of you in Jharkhand, from Romania.",
+    "Johar! Namaste! Warm greetings to all of you in Jharkhand, from Romania."),
+  S("Romania is a country in south-eastern Europe, almost six thousand kilometres from where you are sitting.",
+    "Romania is a country in south-eastern Europe, almost six thousand kilometres from where you are sitting."),
+  S("I'm sorry I couldn't make the journey myself. So this little video will have to travel for me.",
+    "I'm sorry I couldn't make the journey myself. So this little video will have to travel for me."),
+  S("For a few minutes, I'd like to tell you about the people of Romania, and the knowledge they carry: in their villages, in their mountains, and in their hands.",
+    "For a few minutes, I'd like to tell you about the people of Romania, and the knowledge they carry: in their villages, in their mountains, and in their hands."),
+ ]),
+ ("land", [
+  S("Romania curves around the Carpathian Mountains. And the great Danube river ends its long journey here, spreading into a delta before it meets the Black Sea.", None),
+  S("More than nineteen million people live there. Most speak Romanian, a language that comes from Latin.", None),
+  S("But there are also Hungarians, about a million of them, and Roma, Germans, Ukrainians, Lipovans, Tatars, Turks, and more.", None),
+  S("Every community has its own language, its own songs, its own ways of knowing.", None),
+ ]),
+ ("honest", [
+  S("Now, let me be honest with you about something.", None),
+  S("In the language of the United Nations, Romania's villagers are not usually called indigenous peoples.", None),
+  S("Your communities have your own histories, your own struggles, and your own rights. I won't pretend they are the same as those of Romanian villagers.", None),
+  S("But Romanian villages do hold knowledge that no university ever taught: knowledge passed on by doing, by family, and by community.", None),
+  S("That is the common ground I'd like to share with you today.", None),
+ ]),
+ ("shepherds", [
+  S("Let's start with the shepherds.", None),
+  S("For centuries, Romanian shepherds have walked their flocks up to the mountain pastures in summer, and back down to the villages for winter. Following the grass, and the seasons.", None),
+  S("They read the weather. They know every plant, every animal, every path.", None),
+  S("In December 2023, UNESCO recognised this seasonal journey, called transhumance, as living heritage, together with several other countries.",
+    "In December twenty twenty-three, UNESCO recognised this seasonal journey, called transhumance, as living heritage, together with several other countries."),
+  S("It is knowledge you walk, not knowledge you write.", None),
+ ]),
+ ("forest", [
+  S("Next, the forests.", None),
+  S("In the Vrancea mountains, villagers have looked after their forests together, as a commons, in a tradition called obștea, for centuries.",
+    "In the Vrancea mountains, villagers have looked after their forests together, as a commons, in a tradition called ob-shte-ah, for centuries."),
+  S("The forest doesn't belong to one family. It belongs to the whole community.", None),
+  S("Under communism, the state took these commons away. When communism fell, the villages worked hard to get them back.", None),
+  S("For them, a forest is more than timber. It is memory. It is who they are.", None),
+ ]),
+ ("women", [
+  S("Then, the women.", None),
+  S("In Romanian villages, girls learned to weave and to embroider from their mothers and grandmothers.", None),
+  S("The patterns on a traditional blouse, called an ia, often show which region, even which village, it comes from.",
+    "The patterns on a traditional blouse, called an ee-ah, often show which region, even which village, it comes from."),
+  S("Woven wall carpets were made for a bride's dowry.", None),
+  S("UNESCO has recognised both crafts, shared with Romania's neighbour, the Republic of Moldova.", None),
+  S("Every pattern is a kind of language, if you know how to read it.", None),
+ ]),
+ ("songs", [
+  S("Knowledge also lives in song, in dance, and in craft.", None),
+  S("The doina is a sung poem, free in rhythm, full of longing.",
+    "The doy-nah is a sung poem, free in rhythm, full of longing."),
+  S("The căluș is a ritual dance, performed by groups of men, handed down from generation to generation.",
+    "The kah-loosh is a ritual dance, performed by groups of men, handed down from generation to generation."),
+  S("And in Horezu, potters still paint clay with patterns taught inside their families.",
+    "And in Ho-reh-zoo, potters still paint clay with patterns taught inside their families."),
+  S("All three are on UNESCO's list of living heritage.", None),
+ ]),
+ ("plants", [
+  S("And then there is the knowledge of the land itself.", None),
+  S("Village healers know which herb is for which illness, and which wild plants and mushrooms are safe to eat.", None),
+  S("In parts of Transylvania, many farmers still cut their hay meadows with a scythe, late in summer. And those meadows are alive with wildflowers and butterflies.", None),
+ ]),
+ ("fragile", [
+  S("But this knowledge is fragile.", None),
+  S("Millions of Romanians have gone abroad to work. Many villages are growing old. And some young people think the old ways are backward.", None),
+  S("Yet there is a revival too: village museums, craft schools, festivals, and grandmothers teaching children to weave.", None),
+  S("Communities, researchers and schools are working together. Just like your conference.", None),
+ ]),
+ ("lessons", [
+  S("So what would I take from Romania's villages? Three small lessons.", None),
+  S("One. Knowledge lives in practice. It survives only where people use it.", None),
+  S("Two. Communities need rights over their land and forests, or the knowledge loses its home.", None),
+  S("Three. Elders and young people have to meet, or the chain breaks.", None),
+ ]),
+ ("close", [
+  S("To the tribal elders, scholars and students gathered in Jharkhand, the Santal, Munda, Oraon, Ho, and so many others:", None),
+  S("thank you for keeping your knowledge alive, and for sharing it.", None),
+  S("We in Romania would love to learn from you, and to stay in touch.", None),
+  S("Johar, namaste, and thank you. Mulțumesc.",
+    "Johar, namaste, and thank you. Mool-tsoo-mesk."),
+ ]),
+]
