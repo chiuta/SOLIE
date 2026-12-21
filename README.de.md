@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [অসমীয়া](README.as.md) · [اردو](README.ur.md) · [नेपाली](README.ne.md)
 
 # SOLIE: eine Botschaft aus Rumänien
 
@@ -16,10 +16,10 @@ Eine fünfminütige Videobotschaft für die internationale Konferenz „Viksit B
 
 | | |
 |---|---|
-| `index.html` | die Seite mit Videoplayer und Untertiteln in 30 Sprachen |
+| `index.html` | die Seite mit Videoplayer und Untertiteln in 41 Sprachen |
 | `video/solie-web.mp4` | Web-Video, sauberes Bild (mit Untertiteln verwenden) |
 | `video/solie-conference.mp4` | Konferenzversion, englische Untertitel eingebrannt (läuft überall, ohne besonderen Player) |
-| `captions/` | Untertitel in 30 Sprachen (WebVTT und SRT) |
+| `captions/` | Untertitel in 41 Sprachen (WebVTT und SRT) |
 | `build/` | die Skripte, die das Video erzeugen, damit Sie es neu rendern können, zum Beispiel mit Ihrer eigenen Stimme |
 
 XX

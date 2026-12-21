@@ -1,4 +1,4 @@
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [অসমীয়া](README.as.md) · [اردو](README.ur.md) · [नेपाली](README.ne.md)
 
 # SOLIE: un mensaje desde Rumanía
 
@@ -16,10 +16,10 @@ Un mensaje en vídeo de cinco minutos para la conferencia internacional «Viksit
 
 | | |
 |---|---|
-| `index.html` | la página con el reproductor de vídeo y subtítulos en 30 idiomas |
+| `index.html` | la página con el reproductor de vídeo y subtítulos en 41 idiomas |
 | `video/solie-web.mp4` | vídeo web, imagen limpia (para usar con subtítulos) |
 | `video/solie-conference.mp4` | versión para la conferencia, subtítulos en inglés incrustados (se reproduce en cualquier sitio, sin reproductor especial) |
-| `captions/` | subtítulos en 30 idiomas (WebVTT y SRT) |
+| `captions/` | subtítulos en 41 idiomas (WebVTT y SRT) |
 | `build/` | los scripts que generan el vídeo, para rehacerlo, por ejemplo con su propia voz |
 
 XX

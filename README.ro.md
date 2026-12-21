@@ -1,4 +1,4 @@
-[English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md)
+[English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Shqip](README.sq.md) · [Հայերեն](README.hy.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Македонски](README.mk.md) · [Polski](README.pl.md) · [Romani](README.rom.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Руснацькый](README.rue.md) · [Qırımtatarca](README.crh.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [ᱥᱟᱱᱛᱟᱲᱤ](README.sat.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [অসমীয়া](README.as.md) · [اردو](README.ur.md) · [नेपाली](README.ne.md)
 
 # SOLIE: un mesaj din România
 
@@ -16,10 +16,10 @@ Un mesaj video de cinci minute pentru conferința internațională „Viksit Bha
 
 | | |
 |---|---|
-| `index.html` | pagina cu playerul video și subtitrări în 30 limbi |
+| `index.html` | pagina cu playerul video și subtitrări în 41 limbi |
 | `video/solie-web.mp4` | video web, imagine curată (de folosit cu subtitrări) |
 | `video/solie-conference.mp4` | versiunea pentru conferință, cu subtitrări englezești încorporate (se redă oriunde, fără player special) |
-| `captions/` | subtitrări în 30 limbi (WebVTT și SRT) |
+| `captions/` | subtitrări în 41 limbi (WebVTT și SRT) |
 | `build/` | scripturile care generează filmul, ca să-l poți randa din nou, de exemplu cu vocea ta |
 
 XX
@@ -47,4 +47,4 @@ Realizat de Alexandru-Ionuț Chiuță (Alexio)
 
 
 ---
-Note: evreii → idiș (ebraica nu este inclusă); tătarii → tătara crimeeană; lipovenii → rusa; romii → romani. Toate traducerile sunt automate, nerevizuite de vorbitori nativi (cele mai slabe: santali, romani, rusină, tătara crimeeană, idiș, latină). Hindi, bengali și santali au fost adăugate pentru regiunea conferinței; lipsesc mundari, ho, kurukh și nagpuri (vezi CONTRIBUTING.md). Pagina de calitate: https://solie.chiuta.ro/quality.html
+Note: evreii → idiș (ebraica nu este inclusă); tătarii → tătara crimeeană; lipovenii → rusa; romii → romani. Toate traducerile sunt automate, nerevizuite de vorbitori nativi (cele mai slabe: santali, odia, asameză, romani, rusină, tătara crimeeană, idiș, latină). Hindi, bengali și santali au fost adăugate pentru regiunea conferinței; lipsesc mundari, ho, kurukh și nagpuri (vezi CONTRIBUTING.md). Pagina de calitate: https://solie.chiuta.ro/quality.html

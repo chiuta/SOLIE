@@ -3,7 +3,7 @@
 const S=window.SOLIE, UI=S.ui, LANGS=S.langs, page=document.body.dataset.page;
 const $=s=>document.querySelector(s);
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
-const RTL={yi:1};
+const RTL={yi:1,ur:1};
 let lang="en";
 const nav=$("#langs");
 nav.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l,true)));
